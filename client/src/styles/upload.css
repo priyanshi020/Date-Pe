@@ -1,0 +1,88 @@
+.hero {
+  text-align: center;
+  margin: 14px 0 26px;
+}
+
+.hero h1 {
+  font-size: clamp(28px, 5vw, 44px);
+  margin: 0 0 10px;
+  letter-spacing: -0.02em;
+}
+
+.hero p {
+  max-width: 560px;
+  margin: 0 auto;
+  color: var(--muted);
+}
+
+.drop {
+  border: 2px dashed #d8cfe3;
+  border-radius: 20px;
+  background: var(--card);
+  padding: 44px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.drop:hover,
+.drop.over,
+.drop:focus-visible {
+  border-color: var(--pink);
+  background: #fff5f8;
+  outline: none;
+}
+
+.drop__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+}
+
+.drop__inner span {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.drop__icon {
+  font-size: 40px;
+}
+
+.thumbs {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 22px 0;
+}
+
+.thumb {
+  position: relative;
+  width: 150px;
+  height: 190px;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow-photo);
+}
+
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thumb button {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  border: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  cursor: pointer;
+  font-size: 15px;
+  line-height: 1;
+}

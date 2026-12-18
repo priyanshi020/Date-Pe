@@ -1,0 +1,50 @@
+.rank {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  width: 100%;
+  padding: 14px 0;
+  background: none;
+  border: 0;
+  border-top: 1px solid var(--line);
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.rank:first-of-type {
+  border-top: 0;
+}
+
+.rank img {
+  width: 84px;
+  height: 104px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex: none;
+}
+
+.rank__pos {
+  font-size: 28px;
+  font-weight: 800;
+  width: 34px;
+  flex: none;
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.rank__text p {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.rank__score {
+  margin-left: auto;
+  font-size: 24px;
+  font-weight: 800;
+  flex: none;
+}

@@ -1,0 +1,60 @@
+.loader {
+  text-align: center;
+  padding: 70px 0;
+}
+
+.spinner {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  border: 5px solid #f3d9e3;
+  border-top-color: var(--pink);
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.steps {
+  list-style: none;
+  padding: 0;
+  margin: 20px auto 0;
+  max-width: 320px;
+  text-align: left;
+}
+
+.steps li {
+  padding: 6px 0 6px 28px;
+  position: relative;
+  color: #aaa;
+  transition: 0.3s;
+}
+
+.steps li::before {
+  content: '○';
+  position: absolute;
+  left: 4px;
+}
+
+.steps li.active {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.steps li.active::before {
+  content: '◔';
+  color: var(--pink);
+}
+
+.steps li.done {
+  color: var(--muted);
+}
+
+.steps li.done::before {
+  content: '✓';
+  color: var(--good);
+}

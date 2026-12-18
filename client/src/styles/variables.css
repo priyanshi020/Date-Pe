@@ -1,0 +1,16 @@
+:root {
+  --pink: #e11d62;
+  --orange: #ff6b3d;
+  --ink: #17141f;
+  --muted: #6b6778;
+  --line: #ece8f0;
+  --bg: #faf8fc;
+  --card: #fff;
+
+  --good: #16a34a;
+  --ok: #d97706;
+  --bad: #dc2626;
+
+  --grad: linear-gradient(90deg, var(--pink), var(--orange));
+  --shadow-photo: 0 4px 16px rgba(30, 10, 50, 0.12);
+}

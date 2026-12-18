@@ -1,0 +1,48 @@
+.btn {
+  display: block;
+  margin: 0 auto;
+  border: 0;
+  border-radius: 99px;
+  padding: 14px 34px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn--primary {
+  background: var(--grad);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(225, 29, 98, 0.3);
+}
+
+.btn--primary:hover {
+  transform: translateY(-1px);
+}
+
+.btn--ghost {
+  display: inline-block;
+  margin: 0;
+  padding: 10px 18px;
+  font-size: 14px;
+  background: #fff;
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.back {
+  background: none;
+  border: 0;
+  color: var(--pink);
+  font-weight: 600;
+  font-size: inherit;
+  cursor: pointer;
+  padding: 0;
+  margin: 0 0 14px;
+}

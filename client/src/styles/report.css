@@ -1,0 +1,307 @@
+/* ---- top of the report: photo + verdict ---- */
+.report {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 22px;
+  align-items: start;
+  margin-bottom: 18px;
+}
+
+.photo {
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: var(--shadow-photo);
+}
+
+.verdict {
+  border-radius: 20px;
+  padding: 22px;
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.verdict.great,
+.verdict.good {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+}
+
+.verdict.weak {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+}
+
+.verdict.avoid {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+}
+
+.verdict h2 {
+  margin: 0 0 4px;
+  font-size: 22px;
+}
+
+.verdict p {
+  margin: 0;
+  color: #3d3948;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 99px;
+  margin-bottom: 8px;
+}
+
+.great .tag,
+.good .tag {
+  background: #bbf7d0;
+  color: #14532d;
+}
+
+.weak .tag {
+  background: #fde68a;
+  color: #78350f;
+}
+
+.avoid .tag {
+  background: #fecaca;
+  color: #7f1d1d;
+}
+
+.notice {
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  color: #9a3412;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+
+/* ---- score ring ---- */
+.ring {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  flex: none;
+}
+
+.ring svg {
+  transform: rotate(-90deg);
+}
+
+.ring__arc {
+  transition: stroke-dashoffset 1s ease;
+}
+
+.ring__num {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.ring__num small {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+/* ---- "why this score" ---- */
+.why__line {
+  margin: 0 0 8px;
+}
+
+.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.two h4 {
+  margin: 0 0 6px;
+}
+
+.pos h4 {
+  color: var(--good);
+}
+
+.neg h4 {
+  color: var(--bad);
+}
+
+.list {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 14px;
+}
+
+.list li {
+  margin: 6px 0;
+}
+
+.cap {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-size: 14px;
+  margin-top: 14px;
+}
+
+/* ---- score breakdown ---- */
+.factor {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+}
+
+.factor:first-of-type {
+  border-top: 0;
+}
+
+.factor__row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.factor__row--button {
+  cursor: pointer;
+  background: none;
+  border: 0;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  padding: 0;
+  color: inherit;
+}
+
+.factor__name {
+  width: 150px;
+  font-weight: 600;
+  font-size: 14px;
+  flex: none;
+}
+
+.bar {
+  flex: 1;
+  height: 10px;
+  border-radius: 99px;
+  background: #f0ecf4;
+  overflow: hidden;
+}
+
+.bar i {
+  display: block;
+  height: 100%;
+  border-radius: 99px;
+  transition: width 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.factor__points {
+  width: 70px;
+  text-align: right;
+  font-size: 13px;
+  color: var(--muted);
+  flex: none;
+}
+
+.factor__detail {
+  margin: 8px 0 0 162px;
+  font-size: 14px;
+  color: #3d3948;
+}
+
+.factor__detail .tip {
+  color: var(--pink);
+  margin-top: 4px;
+}
+
+/* ---- improvement plan ---- */
+.proj {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.proj__arrow {
+  color: var(--pink);
+}
+
+.proj__target {
+  color: var(--good);
+}
+
+.proj__hint {
+  margin-top: 0;
+}
+
+.step {
+  display: flex;
+  gap: 14px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+
+.step:first-of-type {
+  border-top: 0;
+}
+
+.step__num {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--grad);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.step b {
+  display: block;
+}
+
+.step__gain {
+  margin-left: auto;
+  flex: none;
+  color: var(--good);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+@media (max-width: 760px) {
+  .report,
+  .two {
+    grid-template-columns: 1fr;
+  }
+
+  .factor__name {
+    width: 110px;
+  }
+
+  .factor__detail {
+    margin-left: 0;
+  }
+}
