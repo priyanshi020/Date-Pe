@@ -45,6 +45,6 @@ server/                      Node.js + Express
         scorers/             one file per factor
         caps.js verdict.js improvementPlan.js sanitize.js analyze.js
   tests/                     node:test unit + API tests
-docs/                        walkthrough, write-up notes, project status
+
 ```
 
